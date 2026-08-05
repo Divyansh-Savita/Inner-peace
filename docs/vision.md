@@ -40,4 +40,4 @@ Build the world's most trusted AI-powered emotional wellness platform while resp
 - Emotional self-awareness
 - Reduced cognitive overload
 - Positive user retention
-- High trust through strong privacy.
+- High trust through strong privacy
