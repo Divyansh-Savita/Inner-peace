@@ -220,7 +220,7 @@ Guided meditation platform.
 
 - Friendly onboarding
 - Habit formation
-- Educational content
+- Educational content.
 
 ## Weaknesses
 
